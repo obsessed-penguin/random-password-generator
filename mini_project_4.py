@@ -38,23 +38,23 @@ def main_part():
                 rule = list(range(password_len))
                 result = ["*"] * password_len
 
-
                 for i in range(num):
+                    
                     number_index = choice(rule)
                     result[number_index] = choice(ascii_lowercase)
                     rule.remove(number_index)
 
-                for i in range(num):
+                    
                     number_index = choice(rule)
                     result[number_index] = choice(ascii_uppercase)
                     rule.remove(number_index)
 
-                for i in range(num):
+                    
                     number_index = choice(rule)
                     result[number_index] = choice(digits)
                     rule.remove(number_index)
 
-                for i in range(num):
+
                     number_index = choice(rule)
                     result[number_index] = choice(punctuation)
                     rule.remove(number_index)
